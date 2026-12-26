@@ -1,0 +1,46 @@
+# Datasets, fitted artifacts, and generated notebook exports
+/RDD-Archive/
+/data/
+/datasets/
+/artifacts/
+/models/
+/checkpoints/
+/kaggle-input/
+/kaggle-working/
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.parquet
+*.feather
+*.onnx
+*.pt
+*.pth
+*.zip
+*.tar
+*.tar.gz
+*.partial
+*.html
+
+# Notebook, Python, and environment state
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.virtual_documents/
+*.log
+
+# Local credentials and OS files
+.env
+.env.*
+kaggle.json
+.kaggle/
+*.pem
+*.key
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Match the saved fitted-artifact evaluations.
+scikit-learn==1.6.1
+numpy
+pandas
+scipy
+scikit-image
+opencv-python-headless
+matplotlib
+joblib
+threadpoolctl
+tqdm
+ipython
+jupyterlab

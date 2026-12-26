@@ -1,0 +1,13 @@
+experiment_id,owner,model,feature_set,train_set,test_set,seed,train_size,accuracy,macro_f1
+M4_linear_svc_baseline_rdd_val,Hiba,linear_svc,baseline,RDD full,rdd_val,42,48253,0.654573326520184,0.6059450612602318
+M4_linear_svc_baseline_pak_val,Hiba,linear_svc,baseline,RDD full,pak_val,42,48253,0.42857142857142855,0.37039175475241054
+M4_linear_svc_M4a_rdd_val,Hiba,linear_svc,M4a,RDD full,rdd_val,42,48253,0.6520183955033214,0.6025218509486243
+M4_linear_svc_M4a_pak_val,Hiba,linear_svc,M4a,RDD full,pak_val,42,48253,0.45604395604395603,0.4189453127795761
+M4_linear_svc_M4b_rdd_val,Hiba,linear_svc,M4b,RDD full,rdd_val,42,96506,0.6515074092999489,0.6027531628040124
+M4_linear_svc_M4b_pak_val,Hiba,linear_svc,M4b,RDD full,pak_val,42,96506,0.45054945054945056,0.4172978280507443
+M4_histgb_baseline_rdd_val,Hiba,histgb,baseline,RDD full,rdd_val,42,48253,0.7367399080224833,0.6922263820883943
+M4_histgb_baseline_pak_val,Hiba,histgb,baseline,RDD full,pak_val,42,48253,0.5054945054945055,0.42949077257384516
+M4_histgb_M4a_rdd_val,Hiba,histgb,M4a,RDD full,rdd_val,42,48253,0.7288707204905468,0.6794643359119263
+M4_histgb_M4a_pak_val,Hiba,histgb,M4a,RDD full,pak_val,42,48253,0.4340659340659341,0.3885826271781571
+M4_histgb_M4b_rdd_val,Hiba,histgb,M4b,RDD full,rdd_val,42,96506,0.7327542156361778,0.6872394199167171
+M4_histgb_M4b_pak_val,Hiba,histgb,M4b,RDD full,pak_val,42,96506,0.45054945054945056,0.4184040724339232

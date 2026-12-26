@@ -1,0 +1,3 @@
+method,finalist,config,rdd_val_f1,pak_val_f1,verdict
+M5,LinearSVC V2,coral50,0.49956534944875386,0.37627990564095865,negative result
+M5,LinearSVC V2,coral100,0.5160280995856719,0.3251153309248641,negative result

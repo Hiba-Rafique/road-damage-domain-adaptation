@@ -1,0 +1,6 @@
+model,pct,seed,weight,n_local_imgs,n_local_patches,pak_val_all5,pak_val_rule30,rdd_val_macro_f1,fit_s
+LogReg (DEV),0,0,1.0,0,0,0.3849,0.5031,0.5919,107
+LogReg (DEV),5,0,1.0,7,13,0.3849,0.5031,0.591,103
+LogReg (DEV),5,1,1.0,7,17,0.3849,0.5031,0.5917,107
+LogReg (DEV),10,0,1.0,13,29,0.3881,0.511,0.5923,108
+LogReg (DEV),10,1,1.0,13,34,0.3849,0.5031,0.5914,106

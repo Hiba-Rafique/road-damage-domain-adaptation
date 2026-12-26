@@ -1,0 +1,5 @@
+comparison,diff,ci95_low,ci95_high,p_not_better,ci_excludes_0
+LogReg M6 (importance weighting a=0.25) vs zero-shot,0.012,-0.022,0.0473,0.248,False
+"LogReg M7 (EasyAdapt, 100%, w=20) vs zero-shot",0.005,-0.0614,0.0699,0.4462,False
+"LinearSVC M7 (EasyAdapt, 100%, w=1) vs zero-shot",0.0072,-0.057,0.0704,0.418,False
+"Balanced HistGB M1 (50%, w=20, mean of 3 seeds) vs original",0.0669,0.0333,0.1022,0.0,True

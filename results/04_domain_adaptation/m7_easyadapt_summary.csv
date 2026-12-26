@@ -1,0 +1,10 @@
+model,method,weight,pct,pak_val_all5,pak_val_rule30,rdd_val,gain_vs_no_pak,rdd_drop,upweight_w20_at_50
+LinearSVC V2,EasyAdapt,1,50,0.4024,0.6977,0.6067,0.032,-0.0008,0.4177
+LinearSVC V2,EasyAdapt,1,100,0.4446,0.7178,0.6076,0.0742,-0.0017,0.4177
+LinearSVC V2,EasyAdapt,20,50,0.3845,0.6863,0.6067,0.0141,-0.0008,0.4177
+LinearSVC V2,EasyAdapt,20,100,0.4222,0.6855,0.6077,0.0518,-0.0018,0.4177
+LogReg,EasyAdapt,1,50,0.4187,0.6838,0.5894,0.0338,0.0025,0.4227
+LogReg,EasyAdapt,1,100,0.4471,0.7196,0.5903,0.0622,0.0016,0.4227
+LogReg,EasyAdapt,20,50,0.4052,0.6923,0.5899,0.0203,0.002,0.4227
+LogReg,EasyAdapt,20,100,0.4589,0.7239,0.5903,0.074,0.0016,0.4227
+LogReg,Upweight,20,50,0.4227,0.5721,0.5829,0.0378,0.009,0.4227
