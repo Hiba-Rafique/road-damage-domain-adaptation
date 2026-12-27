@@ -1,0 +1,4 @@
+method,test_set,repeats,macro_f1_mean,macro_f1_std,accuracy_mean,accuracy_std,delta_vs_original
+M4a,rdd_test,1,0.601106,NaN,0.641774,NaN,-0.012738
+M4a+M1,rdd_test,3,0.593236,0.001332,0.636542,0.001076,-0.020609
+original,rdd_test,1,0.613844,NaN,0.649252,NaN,0.000000

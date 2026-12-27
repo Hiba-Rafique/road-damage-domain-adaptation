@@ -1,0 +1,4 @@
+method,test_set,repeats,macro_f1_mean,macro_f1_std,accuracy_mean,accuracy_std,delta_vs_original
+M4a,pak_test,1,0.433181,NaN,0.472067,NaN,-0.043613
+M4a+M1,pak_test,3,0.481355,0.014718,0.532588,0.018174,0.004560
+original,pak_test,1,0.476795,NaN,0.513966,NaN,0.000000
